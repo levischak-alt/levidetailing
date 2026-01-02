@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Levi Detailing Service | Mobile Car Detailing Chicago</title>
+  <meta name="description" content="Levi Detailing Service offers mobile car wash and detailing in Chicago. Servicio de detailing a domicilio.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #000;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .price {
+      color: #007bff;
+      font-weight: bold;
+    }
+    .cta {
+      background: #007bff;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .cta a {
+      background: white;
+      color: #007bff;
+      padding: 15px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    footer {
+      background: #000;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Levi Detailing Service</h1>
+  <p>Mobile Car Detailing • Detailing a Domicilio</p>
+  <p>📞 331-454-1507</p>
+</header>
+
+<section>
+  <h2>🇺🇸 About Us</h2>
+  <p>
+    Levi Detailing Service provides professional mobile car detailing in Chicago.
+    We come to your home or workplace and leave your vehicle spotless using
+    high-quality products and careful attention to detail.
+  </p>
+
+  <h2>🇲🇽 Sobre Nosotros</h2>
+  <p>
+    Levi Detailing Service ofrece servicio profesional de detailing móvil en Chicago.
+    Vamos hasta tu casa o trabajo para dejar tu auto limpio, protegido y como nuevo.
+  </p>
+</section>
+
+<section>
+  <h2>🚗 Our Services / Nuestros Servicios</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Basic Wash / Lavado Básico</h3>
+      <p>Exterior wash, rims and quick interior cleaning.</p>
+      <p class="price">From / Desde $99</p>
+    </div>
+
+    <div class="card">
+      <h3>Full Detailing</h3>
+      <p>Complete interior & exterior deep cleaning.</p>
+      <p class="price">From / Desde $199</p>
+    </div>
+
+    <div class="card">
+      <h3>Premium Detailing</h3>
+      <p>Deep detailing, paint protection and finishes.</p>
+      <p class="price">From / Desde $299</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Book Your Appointment / Agenda tu cita</h2>
+  <p>Chicago & Suburbs</p>
+  <a href="tel:3314541507">📞 Call Now / Llamar</a>
+</section>
+
+<footer>
+  <p>© 2026 Levi Detailing Service | Mobile Detailing Chicago</p>
+</footer>
+
+</body>
+</html>
